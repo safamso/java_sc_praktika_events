@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events istifade</title>
+    <link rel="stylesheet" href="/src/css/main.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div id="addModal" style="background-color: rgba(0,0,0,0.3);" class="container-fluid  min-vh-100 d-none d-flex justify-content-center align-items-center position-fixed left-0 start-0 z-3">
+    <div class="p-5 rounded w-50 d-flex justify-content-center ">  <!-- bu sahə addModal menyusuna aiddir yəni gizlənən menyu -->
+        <div style="max-width:500px" class="p-5 bg-light rounded">
+                <input id="nameInput" class="form-control" type="text" placeholder="Məhsulun adı">
+                <input id="priceInput" class="form-control my-3" type="text" placeholder="Məhsulun qiyməti">
+                <button id="addBtn" class="btn btn-primary w-100">Əlavə et</button>
+                <button id="hideBtn" class="btn btn-danger w-100 my-3">Geri</button>
+            </div>
+
+    </div>
+  </div>
+    <div class="container">
+        <div  class="w-100 min-vh-100 d-flex flex-column gap-5 justify-content-center align-items-center">
+             <div class="w-50 d-flex gap-2 justify-content-center align-items-center">
+                 <input id="searchInput" class="form-control" type="text" placeholder="Axtar">     <!--Axtarış inputu -->
+    <button id="showBtn" class="btn btn-success" style="width: 120px;">Əlavə et</button>           <!--Əlavə et düyməsi -->
+    </div>
+            <div class="w-50 p-5 border-top">                                                        <!--Əlavə olunan Mehsulların ekran eks olunması-->
+                <table class="table text-center">
+                    <thead>
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">Adı</th>
+                            <th scope="col">Qiyməti</th>
+
+                        </tr>
+                    </thead>
+                    <tbody id="tBody">
+
+
+                    </tbody>
+                    <tfoot>
+                        <tr>  <!--Ümumi qiymət bölməsi -->
+                            <th scope="col">Ümumi qiymət</th>
+                            <th id="totalPrice" scope="col"> 0 ₼</th>
+
+
+                        </tr>
+
+                    </tfoot>
+                </table>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    </ul>
+
+
+
+
+
+
+
+    <script src="/src/js/main.js"></script>
+</body>
+
+</html>
